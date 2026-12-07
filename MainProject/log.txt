@@ -1,4 +1,4 @@
-Created GraphicsDevice_DX12 (436 ms)
+Created GraphicsDevice_DX12 (430 ms)
 Adapter: NVIDIA GeForce RTX 4050 Laptop GPU
 he::gamepad Initialized (1 ms)
 InputSystem Initialized (1 ms)
@@ -20,27 +20,27 @@ No embedded shaders found, shaders will be compiled at runtime if needed.
 
 Number of shared allocators (there is one per object type): 77
 
-wi::audio Initialized [XAudio2] (496 ms)
+wi::audio Initialized [XAudio2] (491 ms)
 
-wi::jobsystem Initialized with 22 cores in 36.99 ms
+wi::jobsystem Initialized with 22 cores in 23.33 ms
 	High priority threads: 21
 	Low priority threads: 20
 	Streaming threads: 1
 
-wi::physics Initialized [Jolt Physics 5.4.0] (2 ms)
-wi::texturehelper Initialized (18 ms)
-wi::image Initialized (250 ms)
-wi::TrailRenderer Initialized (259 ms)
-wi::font Initialized (327 ms)
-wi::GPUBVH Initialized (410 ms)
-wi::GaussianSplatModel Initialized (618 ms)
-wi::gpusortlib Initialized (834 ms)
-wi::HairParticleSystem Initialized (964 ms)
-wi::Ocean Initialized (1132 ms)
-wi::renderer Initialized (1505 ms)
-wi::EmittedParticleSystem Initialized (1549 ms)
+wi::physics Initialized [Jolt Physics 5.4.0] (1 ms)
+wi::texturehelper Initialized (20 ms)
+wi::TrailRenderer Initialized (56 ms)
+wi::image Initialized (58 ms)
+wi::font Initialized (254 ms)
+wi::GaussianSplatModel Initialized (287 ms)
+wi::GPUBVH Initialized (480 ms)
+wi::gpusortlib Initialized (848 ms)
+wi::HairParticleSystem Initialized (1100 ms)
+wi::Ocean Initialized (1102 ms)
+wi::renderer Initialized (1489 ms)
+wi::EmittedParticleSystem Initialized (1538 ms)
 
-[wi::initializer] HuEngine Initialized (2086 ms)
+[wi::initializer] HuEngine Initialized (2056 ms)
 Created envprobe depth buffer for request
 	Resolution = 64 * 64 * 6
 	Sample Count = 1

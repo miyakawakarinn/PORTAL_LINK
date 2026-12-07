@@ -15,11 +15,15 @@ void Player::Load()
 
 void Player::Initialize()
 {
-    sprite_.params.siz = sprite_.GetTextureSize();
-    sprite_.params.pos = Math::Vector2(100.0f, 100.0f);
+    sprite_.params.siz = Math::Vector2( sprite_.GetTextureSize())* 0.35f;
+    sprite_.params.pos = Math::Vector2(100.0f, 500.0f);
 }
 
 void Player::Update()
 {
 
+    if (InputSystem.Keyboard.isPressed.D)
+        sprite_.params.pos.x += 4;
+    if (InputSystem.Keyboard.isPressed.A)
+        sprite_.params.pos.x -= 4;
 }
