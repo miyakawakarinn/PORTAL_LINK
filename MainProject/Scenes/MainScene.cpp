@@ -24,7 +24,7 @@ void MainScene::ResizeLayout()
 // load resources.
 void MainScene::Load()
 {
-
+	bg_ = Sprite("ファイル名.拡張子");
 
 
 	Scene::Load();

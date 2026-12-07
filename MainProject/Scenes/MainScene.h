@@ -17,7 +17,7 @@ public:
 	void Update(float deltaTime) override;
 
 private:
-
+	HE::Sprite bg_;
 
 
 };
