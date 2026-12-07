@@ -24,8 +24,8 @@ void MainScene::ResizeLayout()
 // load resources.
 void MainScene::Load()
 {
-	bg_ = Sprite("ファイル名.拡張子");
-
+	bg_.Load();
+	player_.Load();
 
 	Scene::Load();
 }
@@ -33,7 +33,8 @@ void MainScene::Load()
 // initialize a variables.
 void MainScene::Initialize()
 {
-
+	bg_.Initialize();
+	player_.Initialize();
 }
 
 // releasing resources required for termination.
@@ -45,7 +46,7 @@ void MainScene::Terminate()
 // updates the scene.
 void MainScene::Update(float deltaTime)
 {
-
+	player_.Update();
 
 
 	Scene::Update(deltaTime);

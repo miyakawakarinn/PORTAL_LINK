@@ -1,6 +1,8 @@
 #pragma once
 
 #include "../HuEngine.h"
+#include "../Classes/BG.h"
+#include "../Player/Player.h"
 
 class MainScene : public HE::Scene
 {
@@ -17,7 +19,7 @@ public:
 	void Update(float deltaTime) override;
 
 private:
-	HE::Sprite bg_;
-
+	BG bg_;
+	Player player_;
 
 };

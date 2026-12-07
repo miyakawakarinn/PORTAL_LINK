@@ -23,6 +23,12 @@
     <Filter Include="Framework\ToolKit\HEInput">
       <UniqueIdentifier>{9adc8ffc-5896-4513-91b6-ce0500b04674}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Classes">
+      <UniqueIdentifier>{d8d3a1db-cf2c-4877-afae-22bbcdb332df}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Player">
+      <UniqueIdentifier>{483b6c61-c2fd-4df3-9481-af403b08e0c3}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="stdafx.h">
@@ -79,6 +85,12 @@
     <ClInclude Include="HEToolKit\HEMathematics.h">
       <Filter>Framework\ToolKit</Filter>
     </ClInclude>
+    <ClInclude Include="Classes\BG.h">
+      <Filter>Classes</Filter>
+    </ClInclude>
+    <ClInclude Include="Player\Player.h">
+      <Filter>Player</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="stdafx.cpp">
@@ -110,6 +122,12 @@
     </ClCompile>
     <ClCompile Include="HEToolKit\HEToolKit.cpp">
       <Filter>Framework\ToolKit</Filter>
+    </ClCompile>
+    <ClCompile Include="Classes\BG.cpp">
+      <Filter>Classes</Filter>
+    </ClCompile>
+    <ClCompile Include="Player\Player.cpp">
+      <Filter>Player</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
