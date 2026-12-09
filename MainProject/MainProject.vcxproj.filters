@@ -29,6 +29,12 @@
     <Filter Include="Player">
       <UniqueIdentifier>{483b6c61-c2fd-4df3-9481-af403b08e0c3}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Potal">
+      <UniqueIdentifier>{2e7b6ec5-c200-470e-a085-1f37a0fea774}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Goal">
+      <UniqueIdentifier>{966e52c8-0546-4c1b-8091-e48e455a6d3a}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="stdafx.h">
@@ -88,8 +94,20 @@
     <ClInclude Include="Classes\BG.h">
       <Filter>Classes</Filter>
     </ClInclude>
+    <ClInclude Include="Potal\MouseCursor.h">
+      <Filter>Potal</Filter>
+    </ClInclude>
     <ClInclude Include="Player\Player.h">
       <Filter>Player</Filter>
+    </ClInclude>
+    <ClInclude Include="Goal\GoalDetection.h">
+      <Filter>Goal</Filter>
+    </ClInclude>
+    <ClInclude Include="Scenes\ResultScene.h">
+      <Filter>Scenes</Filter>
+    </ClInclude>
+    <ClInclude Include="Scenes\TitleScene.h">
+      <Filter>Scenes</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
@@ -126,8 +144,20 @@
     <ClCompile Include="Classes\BG.cpp">
       <Filter>Classes</Filter>
     </ClCompile>
+    <ClCompile Include="Potal\MouseCursor.cpp">
+      <Filter>Potal</Filter>
+    </ClCompile>
     <ClCompile Include="Player\Player.cpp">
       <Filter>Player</Filter>
+    </ClCompile>
+    <ClCompile Include="Goal\GoalDetection.cpp">
+      <Filter>Goal</Filter>
+    </ClCompile>
+    <ClCompile Include="Scenes\ResultScene.cpp">
+      <Filter>Scenes</Filter>
+    </ClCompile>
+    <ClCompile Include="Scenes\TitleScene.cpp">
+      <Filter>Scenes</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>

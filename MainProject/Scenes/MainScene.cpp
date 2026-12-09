@@ -26,6 +26,7 @@ void MainScene::Load()
 {
 	bg_.Load();
 	player_.Load();
+	goal_.Load();
 
 	Scene::Load();
 }
@@ -35,6 +36,7 @@ void MainScene::Initialize()
 {
 	bg_.Initialize();
 	player_.Initialize();
+	goal_.Initialize();
 }
 
 // releasing resources required for termination.
@@ -47,6 +49,7 @@ void MainScene::Terminate()
 void MainScene::Update(float deltaTime)
 {
 	player_.Update();
+	goal_.Update();
 
 
 	Scene::Update(deltaTime);

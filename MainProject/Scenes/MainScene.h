@@ -3,6 +3,7 @@
 #include "../HuEngine.h"
 #include "../Classes/BG.h"
 #include "../Player/Player.h"
+#include "../Goal/GoalDetection.h"
 
 class MainScene : public HE::Scene
 {
@@ -21,5 +22,6 @@ public:
 private:
 	BG bg_;
 	Player player_;
+	GoalDetection goal_;
 
 };

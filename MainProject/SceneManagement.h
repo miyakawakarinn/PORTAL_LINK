@@ -4,7 +4,9 @@
 #include <memory>
 
 enum class NextScene : int {
+	TitleScene,
 	MainScene,
+	ResultScene,
 	StartScene = MainScene
 };
 

@@ -26,4 +26,12 @@ void Player::Update()
         sprite_.params.pos.x += 4;
     if (InputSystem.Keyboard.isPressed.A)
         sprite_.params.pos.x -= 4;
+
+    //コリジョン
+    Math::Rectangle player_collision;
+    player_collision.x = sprite_.params.pos.x + 0;
+    player_collision.y = sprite_.params.pos.y + 0;
+    player_collision.width = sprite_.params.siz.x - 0;
+    player_collision.height = sprite_.params.siz.y - 0;
+
 }

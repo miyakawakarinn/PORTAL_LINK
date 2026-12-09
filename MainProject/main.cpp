@@ -10,7 +10,7 @@
 #include "HEToolKit\heRawGamepad.h"
 
 #define HE_KEYBOARD   1
-#define HE_MOUSE      0
+#define HE_MOUSE      1
 #define HE_GAMEPAD    1
 #define HE_FULLSCREEN 0
 enum class Screen : int {
