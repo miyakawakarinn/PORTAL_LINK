@@ -4,6 +4,7 @@
 #include "../Classes/BG.h"
 #include "../Player/Player.h"
 #include "../Goal/GoalDetection.h"
+#include "../Portal/DrowingPortal.h"
 
 class MainScene : public HE::Scene
 {
@@ -23,5 +24,6 @@ private:
 	BG bg_;
 	Player player_;
 	GoalDetection goal_;
+	DrowingPortal drowingPortal_;
 
 };

@@ -120,7 +120,7 @@
     <ClInclude Include="HuEngine.h" />
     <ClInclude Include="InputSystem.h" />
     <ClInclude Include="Player\Player.h" />
-    <ClInclude Include="Potal\MouseCursor.h" />
+    <ClInclude Include="Portal\DrowingPortal.h" />
     <ClInclude Include="Resources\resource.h" />
     <ClInclude Include="SceneManagement.h" />
     <ClInclude Include="Scenes\DontDestroyOnLoad.h" />
@@ -144,7 +144,7 @@
       <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Use</PrecompiledHeader>
     </ClCompile>
     <ClCompile Include="Player\Player.cpp" />
-    <ClCompile Include="Potal\MouseCursor.cpp" />
+    <ClCompile Include="Portal\DrowingPortal.cpp" />
     <ClCompile Include="SceneManagement.cpp">
       <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Use</PrecompiledHeader>
       <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Use</PrecompiledHeader>

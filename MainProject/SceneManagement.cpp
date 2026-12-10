@@ -1,7 +1,9 @@
 #include "stdafx.h"
 
 #include "SceneManagement.h"
+//#include "Scenes/TitleScene.h"
 #include "Scenes/MainScene.h"
+#include "Scenes/ResultScene.h"
 
 void SceneManagement::Initialize()
 {
@@ -25,7 +27,15 @@ std::unique_ptr<HE::Scene> SceneManagement::CreateScene(const NextScene nextScen
 {
 	std::unique_ptr<HE::Scene> scene;
 	switch (nextScene) {
-	case NextScene::MainScene:	scene = std::make_unique<MainScene>();	break;
+
+	//case NextScene::TitleScene:
+	//	scene = std::make_unique<TitleScene>(); break;
+
+	case NextScene::MainScene:	
+		scene = std::make_unique<MainScene>();	break;
+
+	case NextScene::ResultScene:
+		scene = std::make_unique<ResultScene>();	break;
 	}
 	return scene;
 }

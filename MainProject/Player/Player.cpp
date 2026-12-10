@@ -33,5 +33,4 @@ void Player::Update()
     player_collision.y = sprite_.params.pos.y + 0;
     player_collision.width = sprite_.params.siz.x - 0;
     player_collision.height = sprite_.params.siz.y - 0;
-
 }

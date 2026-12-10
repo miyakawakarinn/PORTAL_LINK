@@ -31,6 +31,6 @@ void GoalDetection::Update()
 
     Math::Rectangle player_collision;  // プレイヤーの衝突範囲(値の設定は省略)
     if (goal_collision.Intersects(player_collision)) {
-        // 重なった場合の処理を記述
+        SceneManager.SetNextScene(NextScene::ResultScene);
     }
 }

@@ -27,6 +27,7 @@ void MainScene::Load()
 	bg_.Load();
 	player_.Load();
 	goal_.Load();
+	drowingPortal_.Load();
 
 	Scene::Load();
 }
@@ -37,6 +38,7 @@ void MainScene::Initialize()
 	bg_.Initialize();
 	player_.Initialize();
 	goal_.Initialize();
+	drowingPortal_.Initialize();
 }
 
 // releasing resources required for termination.
@@ -50,6 +52,7 @@ void MainScene::Update(float deltaTime)
 {
 	player_.Update();
 	goal_.Update();
+	drowingPortal_.Update();
 
 
 	Scene::Update(deltaTime);
